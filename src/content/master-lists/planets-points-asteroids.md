@@ -14,6 +14,13 @@ sections:
     headerIcon: "/images/Venus.png"
     is_expanded: true
     cards: 
+      - title: "Sun"
+        icon: "/images/Sun.png"
+        sub_links:
+          - text: "Natal Sun in Capricorn"
+            url: "/blogs/natal-sun-in-capricorn"
+          - text: "Natal Sun in 10th House"
+            url: "/blogs/natal-sun-in-10th-house"
       - title: "Mercury"
         icon: "/images/Mercury.png"
         sub_links:

@@ -1,16 +1,30 @@
 ---
 title: "Planets Astrology ✨"
 headerPills:
-  - text: "Venus"
+  - text: "Sun"
     target: "#section-0"
-  - text: "Saturn"
+  - text: "Venus"
     target: "#section-1"
-  - text: "Neptune"
+  - text: "Saturn"
     target: "#section-2"
-  - text: "Planet Retrogrades + Guides"
+  - text: "Neptune"
     target: "#section-3"
+  - text: "Planet Retrogrades + Guides"
+    target: "#section-4"
 
 sections:
+  - heading: "Sun"
+    description: "Placements in Natal, Solar Return & Transit Charts"
+    headerIcon: "/images/Sun.png"
+    is_expanded: false
+    cards: 
+      - title: "Capricorn + 10H"
+        sub_links:
+          - text: "Natal Sun in Capricorn"
+            url: "/blogs/natal-sun-in-capricorn"
+          - text: "Natal Sun in 10th House"
+            url: "/blogs/natal-sun-in-10th-house"
+
   - heading: "Venus"
     description: "Placements in Natal, Solar Return & Transit Charts"
     headerIcon: "/images/Venus.png"
