@@ -1,6 +1,6 @@
 ---
 title: "Full and New Moon Calendar 🌕🌑✨"
-description: "Learn about all the New & Full Moon pairings of the year along with the Eclipses."
+description: "The Master-List of yearly full and new moon calendars. Learn about new and full moon pairings of the year along with eclipses. This is a comprehensive directory of quick links to monthly and yearly transit posts related to new and full moons, along with major solar and lunar eclipses of the year. Each section contains links neatly categorized for easy access. This lunar calendar includes the dates, signs, degrees, and interpretations for important lunar events of the year, such as new and full moons and solar and lunar eclipses, covered in the posts linked below. Hope you enjoy the read."
 headerPills:
   - text: "2026"
     target: "#section-0"

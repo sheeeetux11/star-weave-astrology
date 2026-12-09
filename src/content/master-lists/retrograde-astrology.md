@@ -1,17 +1,18 @@
 ---
 title: "Retrograde Astrology ✨"
+description: "The Master-List of all retrogrades of astrology planets, points, and asteroids posts. This is a comprehensive directory of quick links to posts covering retrogrades and retrograde survival guides. Each section contains links neatly categorized for easy access. Retrograde interpretations of astrological planets—Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto—and asteroids like Chiron, Juno, Pallas Athena, Ceres, Vesta, Aphrodite, Eros, Psyche, and Sirene, along with retrograde survival guides, are covered in the posts linked below. Interpretations cover natal, transit, solar return, composite, and synastry charts. Hope you enjoy the read."
 headerPills:
   - text: "Planet Retrogrades"
     target: "#section-0"
   - text: "Retrograde Survival Guides"
     target: "#section-1"
-  - text: "Astroid Retrogrades"
+  - text: "Asteroid Retrogrades"
     target: "#section-2"
 
 sections: 
   - heading: "Planet Retrogrades"
     description: "Placements in Natal Chart & Transits"
-    is_expanded: false
+    is_expanded: true
     cards: 
       - title: "Mercury"
         sub_links:

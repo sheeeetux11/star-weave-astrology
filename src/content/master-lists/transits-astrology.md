@@ -1,5 +1,6 @@
 ---
 title: "Transits Astrology ✨"
+description: "The Master-List of yearly transit calendars. This is a comprehensive directory of quick links to learn about all major transits and new and full moon pairings of the year, along with eclipses. Each section contains links neatly categorized for easy access. This transit calendar includes the dates, signs, degrees, and interpretations for important astrological events of the year, such as planetary transits, new and full moons, and solar and lunar eclipses, covered in the posts linked below. Interpretations focus mainly on Transit charts. Hope you enjoy the read."
 headerPills:
   - text: "2026 Transits"
     target: "#section-0"
@@ -12,7 +13,7 @@ headerPills:
 
 sections: 
   - heading: "2026 Transits Astrology"
-    description: "Placements in Natal Chart & Transits"
+    description: "Major Transits, Full & New Moons of 2026"
     is_expanded: true
     cards: 
       - title: "January 2026"
@@ -62,7 +63,7 @@ sections:
             url: "/blogs/new-moon-in-libra-17-oct-10-2026"
 
   - heading: "2025 Transits Astrology"
-    description: "Placements in Natal Chart & Transits"
+    description: "Major Transits, Full & New Moons of 2025"
     is_expanded: false
     cards: 
       - title: "January 2025"
@@ -165,7 +166,7 @@ sections:
             url: "/blogs/new-moon-in-sagittarius-28-dec-20-2025"
 
   - heading: "2024 Transits Astrology"
-    description: "Placements in Natal Chart & Transits"
+    description: "Major Transits, Full & New Moons of 2024"
     is_expanded: false
     cards: 
       - title: "March 2024"
@@ -222,7 +223,7 @@ sections:
             url: "/blogs/mars-opposition-pluto-2024-the-cathartic-opposition-brings-incredible-challenges-opportunities-along-with-major-abundance-nov-3-2024"
 
   - heading: "2023 Transits Astrology"
-    description: "Placements in Natal Chart & Transits"
+    description: "Major Transits, Full & New Moons of 2023."
     is_expanded: false
     cards: 
       - title: "January 2023"

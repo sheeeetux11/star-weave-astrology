@@ -1,5 +1,5 @@
 {
-	"pid": 3490,
+	"pid": 7386,
 	"port": 3000,
 	"url": "http://localhost:3000",
 	"urls": {
@@ -7,12 +7,12 @@
 			"http://localhost:3000/"
 		],
 		"network": [
-			"http://10.0.1.182:3000/"
+			"http://10.0.1.161:3000/"
 		],
 		"networkInterfaceNames": [
 			"eth0"
 		]
 	},
 	"background": false,
-	"startedAt": "2026-11-04T10:10:16.830Z"
+	"startedAt": "2026-12-07T10:36:31.057Z"
 }

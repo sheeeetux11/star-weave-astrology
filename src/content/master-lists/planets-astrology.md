@@ -1,5 +1,6 @@
 ---
 title: "Planets Astrology ✨"
+description: "The Master-List of all astrology planets posts. This is a comprehensive directory of quick links to posts covering placements, retrogrades, and mythology of astrological planets. Each section contains links neatly categorized for easy access. Sign and house placements of the 10 astrological planets—Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto—along with their retrograde interpretations and major aspects with other planets, asteroids, and astrological points are covered in the posts linked below. Interpretations cover natal, transit, solar return, composite, and synastry charts. Hope you enjoy the read."
 headerPills:
   - text: "Sun"
     target: "#section-0"

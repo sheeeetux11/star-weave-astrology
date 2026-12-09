@@ -1,5 +1,6 @@
 ---
 title: "Asteroid Astrology ✨"
+description: "The Master-List of all asteroid placements and aspects posts. This is a comprehensive directory of quick links to posts covering asteroid placements, aspects, mythology, and retrogrades. Each section contains links neatly categorized for easy access. Major asteroids like Chiron, Juno, Pallas Athena, Ceres, Vesta, Aphrodite, Eros, and Psyche, along with niche asteroids like Sirene 1009 and Black Moon Lilith, are covered in the posts linked below. Interpretations cover natal and transit charts. Hope you enjoy the read."
 headerPills:
   - text: "Chiron"
     target: "#section-0"
@@ -7,14 +8,13 @@ headerPills:
     target: "#section-1"
   - text: "Sirene 1009"
     target: "#section-2"
-  - text: "Astroid Retrogrades"
+  - text: "Asteroid Retrogrades"
     target: "#section-3"
-  - text: "Astroid Mythology"
+  - text: "Asteroid Mythology"
     target: "#section-4"
 
 sections:
   - heading: "Chiron"
-    url: "/blogs/chiron-the-crux-of-transcendence"
     description: "Placements in Natal, Solar Return & Transit Charts"
     is_expanded: true
     cards: 
@@ -80,7 +80,6 @@ sections:
             url: "/blogs/black-moon-lilith-transit-in-leo-jan-8-2023"
 
   - heading: "Sirene 1009"
-    url: "/blogs/sirene-asteroid-1009-astrology-natal-placements-degrees-aspects-mythology"
     description: "Placements in Natal, Solar Return & Transit Charts"
     is_expanded: false
     cards: 
@@ -179,13 +178,12 @@ sections:
         sub_links:
           - text: "Natal Rx"
             url: "/blogs/natal-psyche-16-retrograde"
-      - title: "Sirene"
+      - title: "Sirene 1009"
         sub_links:
           - text: "Natal Rx"
             url: "/blogs/sirene-asteroid-in-retrograde-natal"
 
   - heading: "Asteroid Mythology"
-    url: "/blogs/mythology-x-astrology-of-asteroids"
     description: "Placements in Natal Chart & Transits"
     is_expanded: false
     cards: 
@@ -221,11 +219,11 @@ sections:
         sub_links:
           - text: "Mythology + Astrology"
             url: "/blogs/eros-433-mythology-x-astrology-of-asteroids"
-      - title: "Psyche"
+      - title: "Psyche 16"
         sub_links:
           - text: "Mythology + Astrology"
             url: "/blogs/psyche-16-mythology-x-astrology-of-planets-asteroids"
-      - title: "Sirene"
+      - title: "Sirene 1009"
         sub_links:
           - text: "Mythology + Astrology"
             url: "/blogs/sirene-asteroid-mythology-natal-interpretation"

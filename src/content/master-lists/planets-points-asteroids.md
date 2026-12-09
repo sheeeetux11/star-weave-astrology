@@ -1,11 +1,12 @@
 ---
 title: "Planets + Points + Asteroids ✨"
+description: "The Master-List of all astrology planets, points, and asteroids posts. This is a comprehensive directory of quick links to posts covering placements, retrogrades, and mythology. Each section contains links neatly categorized for easy access. Interpretations for sign and house placements of the 10 astrological planets—Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto—along with their retrograde interpretations, major astrological points like Ascendant, Midheaven MC, North Node, Part of Fortune, and Black Moon Lilith, and asteroids like Chiron, Juno, Pallas Athena, Ceres, Vesta, Aphrodite, Eros, Psyche, and Sirene are covered in the posts linked below. Interpretations cover natal, transit, solar return, composite, and synastry charts. Hope you enjoy the read."
 headerPills:
   - text: "Planets Astrology"
     target: "#section-0"
   - text: "Astrological Points"
     target: "#section-1"
-  - text: "Astroid Astrology"
+  - text: "Asteroid Astrology"
     target: "#section-2"
 
 sections: 

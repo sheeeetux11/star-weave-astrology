@@ -1,5 +1,6 @@
 ---
 title: "Part of Fortune 🍀✨"
+description: "The Master-List of all Part of Fortune Posts. This is a comprehensive directory of quick links to all Placements & Aspects of Part of Fortune posts. Each section contains the links to posts neatly categorized for easy access. All the Sign & House placements of Part of Fortune (Pars Fortuna) and Major Aspects with Planets & other Astrological Points are covered in the posts linked below. The interpretations cover Natal, Solar Return, Composite & Synastry charts. Hope you enjoy the read."
 headerPills:
   - text: "Part of Fortune"
     target: "#section-0"

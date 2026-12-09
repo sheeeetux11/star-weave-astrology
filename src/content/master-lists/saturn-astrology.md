@@ -1,5 +1,6 @@
 ---
 title: "Saturn Astrology ✨"
+description: "The Master-List of all Saturn Astrology Posts. This is a comprehensive directory of quick links to posts of all Saturn Placements & Aspects. Each section contains the links to posts neatly categorized for easy access. Interpretation for all the Sign & House placements of Saturn and it’s Major Aspects to other Planets, Asteroids & Astrological Points are covered in the posts linked below. The interpretations cover Natal, Solar Return, Composite & Synastry charts. Hope you enjoy the read."
 headerPills:
   - text: "Saturn Astrology"
     target: "#section-0"
