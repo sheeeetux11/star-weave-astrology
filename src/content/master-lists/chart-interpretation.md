@@ -7,7 +7,7 @@ headerPills:
 
 sections:
   - heading: "Natal Chart"
-    description: "Interpreting the Natal Chart (Updating soon)"
+    description: "Interpreting the Natal Chart"
     is_expanded: false
     cards: 
       - title: "Placements"

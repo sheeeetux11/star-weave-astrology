@@ -7,7 +7,7 @@ headerPills:
 
 sections:
   - heading: "Nakshatras (Lunar Mansions)"
-    description: "27 Nakshatras (Updating soon)"
+    description: "27 Nakshatras"
     is_expanded: false
     cards: 
       - title: "Ashwini"

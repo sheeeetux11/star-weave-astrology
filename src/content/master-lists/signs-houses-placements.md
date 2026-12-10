@@ -9,7 +9,7 @@ headerPills:
 
 sections:
   - heading: "Zodiac Signs"
-    description: "12 Zodiac Signs (Updating soon)"
+    description: "12 Zodiac Signs"
     is_expanded: false
     cards: 
       - title: "Aries"
@@ -22,7 +22,7 @@ sections:
             url: "/master-lists/planets-points-asteroids"
 
   - heading: "Houses"
-    description: "12 Houses (Updating soon)"
+    description: "12 Houses"
     is_expanded: false
     cards: 
       - title: "1H"
